@@ -5,5 +5,3 @@
 # Installation
 
 # User Manual
-
-# Event API

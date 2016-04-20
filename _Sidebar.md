@@ -1,6 +1,6 @@
 #### [[Home]]
 
 #### [[Installation]]
-* [[Installation]](#Requirements)
+* [Installation#Requirements](Requirements)
 * Manual setup
   * [[Rodan task queue]]

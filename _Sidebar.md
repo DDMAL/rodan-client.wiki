@@ -1,6 +1,6 @@
 #### [[Home]]
 
 #### [[Installation]]
-* [[Quick setup: automated script]]
+* [[Installation]](#Requirements)
 * Manual setup
   * [[Rodan task queue]]

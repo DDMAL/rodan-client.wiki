@@ -2,4 +2,6 @@
 
 #### [[Installation]]
 * [Requirements](Installation#Requirements)
-  * [[Rodan task queue]]
+  * [Server](Installation#Server)
+  * [Node and JSPM](Installation#Node-and-JSPM)
+  

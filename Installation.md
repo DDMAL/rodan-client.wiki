@@ -3,18 +3,24 @@ The following are instructions for installing Rodan Client on a Linux environmen
 
 For the instructions below, we'll assume that you are `user` logged on `computer` and working in your `~` (home) directory.
 
-### Install Node.js
+### 1. Install Node.js
 Rodan Client uses [Node.js](https://nodejs.org/en/) for many of its dependencies. Installation instructions for various platforms can be found [here](https://nodejs.org/en/download/package-manager/).
 
-### Install latest version of npm
+### 2. Install latest version of npm
 [npm](https://www.npmjs.com/) is a package manager for JavaScript. When Node.js is installed, npm is also installed, but not necessarily the latest version. It is recommended that you install version 3.8.2 or later. Instructions for updating npm can be found [here](https://docs.npmjs.com/getting-started/installing-node).
 
-### Clone the repository
+### 3. Clone the repository
 ```
 user@computer:~$ git clone https://github.com/DDMAL/rodan-client.git
 ```
 
-### 3. Install development dependencies.
+### Install development dependencies
+Part of 
+```
+user@computer:~$ cd rodan-client
+user@computer:~/rodan-client$ npm install
+```
+
 ### 4. Install application dependencies.
 ### 5. Configure.
 ### 6. Deploy.

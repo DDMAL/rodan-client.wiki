@@ -62,4 +62,12 @@ user@computer:~/rodan-client$ cp configuration.json.example configuration.json
 user@computer:~/rodan-client$ cp js/Plugins.js.example Plugins.js
 ```
 
+Next, we need make small edits to each.
+
+##### `configuration.json`
+
+
+##### `js/Plugins.js`
+
+
 ### 6. Deploy.

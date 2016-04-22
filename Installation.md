@@ -15,7 +15,7 @@ user@computer:~$ git clone https://github.com/DDMAL/rodan-client.git
 ```
 
 ### Install development dependencies
-Part of the deployment of Rodan Client is the installation of build dependencies. These are declared in the `devDependencies` section of `package.json`. When `npm install` is run from the root repository directory (i.e. `rodan-client`), `npm` downloads and installs each of the development dependencies in `rodan-client/node_modules`.
+Part of the deployment of Rodan Client is the installation of build dependencies. These are declared in the `devDependencies` section of `package.json`. When `npm install` is run from the root repository directory (i.e. `rodan-client`), npm downloads and installs each of the development dependencies in `rodan-client/node_modules`.
 ```
 user@computer:~$ cd rodan-client
 user@computer:~/rodan-client$ npm install
@@ -24,7 +24,22 @@ user@computer:~/rodan-client$ npm install
 _Note: A list of all development dependencies and their purpose can be found [here](Dependencies)._
 
 ### 4. Install application dependencies.
+The application dependencies are JavaScript applications that Rodan Client requires when running in a browser. These are managed and installed by [jspm](http://jspm.io/). jspm was installed as a local development dependency in the previous step.
 
+The binaries for locally-install Node.js applications, such as jspm, are located in `rodan-client/node_modules/.bin/`. 
+
+```
+user@computer:~/rodan-client$ ./node_modules/.bin/jspm install -y
+```
+
+The above command will:
+* create a directory `rodan-client/web`
+* create a file `rodan-client/web/config.js`
+* download and install the application dependencies to `rodan-client/web/libs/`.
+
+What jspm is doing is creating a web application directory (i.e. `web`) where the application will reside.
+
+_Note: A list of all application dependencies and their purpose can be found [here](Dependencies)._
 
 ### 5. Configure.
 ### 6. Deploy.

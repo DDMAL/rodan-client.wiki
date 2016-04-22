@@ -12,11 +12,12 @@ Rodan Client uses [Node.js](https://nodejs.org/en/) for many of its dependencies
 [npm](https://www.npmjs.com/) is a package manager for JavaScript. When Node.js is installed, npm is also installed, but not necessarily the latest version. It is recommended that you install version 3.8.2 or later. Instructions for updating npm can be found [here](https://docs.npmjs.com/getting-started/installing-node).
 
 ### 3. Clone the repository
+The Rodan Client source is hosted on GitHub (which you probably already knew).
 ```
 user@computer:~$ git clone https://github.com/DDMAL/rodan-client.git
 ```
 
-### Install development dependencies
+### 4. Install development dependencies
 Part of the deployment of Rodan Client is the installation of build dependencies. These are declared in the `devDependencies` section of `package.json`. When `npm install` is run from the root repository directory (i.e. `rodan-client`), npm downloads and installs each of the development dependencies in `rodan-client/node_modules`.
 ```
 user@computer:~$ cd rodan-client
@@ -25,7 +26,7 @@ user@computer:~/rodan-client$ npm install
 
 _Note: A list of all development dependencies and their purpose can be found [here](Dependencies)._
 
-### 4. Install application dependencies.
+### 5. Install application dependencies.
 The application dependencies are JavaScript applications that Rodan Client requires when running in a browser. These are managed and installed by [jspm](http://jspm.io/). jspm was installed as a local development dependency in the previous step.
 
 The binaries for locally-install Node.js applications, such as jspm, are located in `rodan-client/node_modules/.bin/`. 
@@ -43,5 +44,7 @@ What jspm is doing is creating a web application directory (i.e. `web`) where th
 
 _Note: A list of all application dependencies and their purpose can be found [here](Dependencies)._
 
-### 5. Configure.
+### 5. Configure
+
+
 ### 6. Deploy.

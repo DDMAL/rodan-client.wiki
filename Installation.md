@@ -45,6 +45,21 @@ What jspm is doing is creating a web application directory (i.e. `web`) where th
 _Note: A list of all application dependencies and their purpose can be found [here](Dependencies)._
 
 ### 5. Configure
+Rodan Client requires very little configuration to get started. Only two files need to be managed:
 
+* `rodan-client/configuration.json`
+* `rodan-client/js/Plugins.js`.
+
+When Rodan Client is cloned, these files do not yet exist. Instead, there is:
+
+* `rodan-client/configuration.json.example`
+* `rodan-client/js/Plugins.js.example`.
+
+First, we need to copy these files without the `.example` extension.
+
+```
+user@computer:~/rodan-client$ cp configuration.json.example configuration.json
+user@computer:~/rodan-client$ cp js/Plugins.js.example Plugins.js
+```
 
 ### 6. Deploy.

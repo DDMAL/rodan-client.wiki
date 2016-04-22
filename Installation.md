@@ -73,7 +73,11 @@ At a minimum, we need to set the URL of the Rodan server and the authentication 
 
 For a full description of configuration options, please go [here](Configuration).
 
+_Note: The `WORKFLOWBUILDERGUI` settings in `configuration.json` are the settings for the Workflow Builder GUI plugin. This plugin is discussed below._
+
 ##### `js/Plugins.js`
-Rodan Client comes with a plugin that allows a user to create and edit Workflows via a GUI, the Workflow Builder GUI.
+Rodan Client comes with a plugin that allows a user to create and edit Workflows via a GUI, the Workflow Builder GUI. `js/Plugins.js` lets Rodan Client know what plugins exist and where the are located. For a standard Rodan Client install, no modifications need to be made to `js/Plugins.js`. However, if you wish to add plugins in the future, this file will have to be modified.
+
+_Note: Information on developing and adding plugins can be found [here](Plugins).
 
 ### 6. Deploy.

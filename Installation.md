@@ -78,6 +78,28 @@ _Note: The `WORKFLOWBUILDERGUI` settings in `configuration.json` are the setting
 ##### `js/Plugins.js`
 Rodan Client comes with a plugin that allows a user to create and edit Workflows via a GUI, the Workflow Builder GUI. `js/Plugins.js` lets Rodan Client know what plugins exist and where the are located. For a standard Rodan Client install, no modifications need to be made to `js/Plugins.js`. However, if you wish to add plugins in the future, this file will have to be modified.
 
-_Note: Information on developing and adding plugins can be found [here](Plugins).
+_Note: Information on developing and adding plugins can be found [here](Plugins)._
 
-### 6. Deploy.
+### 6. Deploy
+Rodan Client uses [Gulp](http://gulpjs.com/) to manage deployment, both for development and production. How Rodan Client can be deployed is defined in `gulpfile.js`. Just like jspm, Gulp was installed as a development dependency, so its binary is located in `node_modules/.bin'. 
+
+The `gulpfile.js` defines three entry points to deploy Rodan Client. Choose the one best suited for your needs.
+
+##### Development
+```
+user@computer:~/rodan-client$ ./node_modules/.bin/gulp
+```
+or
+```
+user@computer:~/rodan-client$ ./node_modules/.bin/gulp develop
+```
+
+The `develop` task is the default task in `gulpfile.js`. This type of deployment is meant for debugging and development. It will:
+ * link JavaScript source files, resources, styles, and configuration to `rodan-client/web`
+ * run [JSHint](http://jshint.com/) on the JavaScript source
+ * start a small web server that hosts the application on your machine's IP at port 9001.
+
+##### Production
+```
+user@computer:~/rodan-client$ ./node_modules/.bin/gulp dist
+```

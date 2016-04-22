@@ -3,6 +3,8 @@ The following are instructions for installing Rodan Client on a Linux environmen
 
 For the instructions below, we'll assume that you are `user` logged on `computer` and working in your `~` (home) directory.
 
+### Files
+
 ### 1. Install Node.js
 Rodan Client uses [Node.js](https://nodejs.org/en/) for many of its dependencies. Installation instructions for various platforms can be found [here](https://nodejs.org/en/download/package-manager/).
 

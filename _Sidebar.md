@@ -4,3 +4,4 @@
 #### [[Developer Manual]]
  * [[Dependencies]]
  * [[Files]]
+ * [[Plugins]]

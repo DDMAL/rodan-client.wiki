@@ -65,9 +65,15 @@ user@computer:~/rodan-client$ cp js/Plugins.js.example Plugins.js
 Next, we need make small edits to each.
 
 ##### `configuration.json`
+At a minimum, we need to set the URL of the Rodan server and the authentication type.
 
+* `SERVER_URL`: This is the endpoint of the Rodan server you want the client to interact with. For example, if the server was at IP 123.456.789.1 on port 8080, you would set `"SERVER_URL": "http://123.456.789.1:8080"`.
+
+* `SERVER_AUTHENTICATION_TYPE`: This tells the client which authentication type to use - token or session. Token is recommended, but it depends on the Rodan server. For example, if the server uses token authentication, you would set `"SERVER_AUTHENTICATION_TYPE": "token"`.
+
+For a full description of configuration options, please go [here](Configuration).
 
 ##### `js/Plugins.js`
-
+Rodan Client comes with a plugin that allows a user to create and edit Workflows via a GUI, the Workflow Builder GUI.
 
 ### 6. Deploy.

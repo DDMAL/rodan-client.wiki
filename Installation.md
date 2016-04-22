@@ -5,6 +5,17 @@ For the instructions below, we'll assume that you are `user` logged on `computer
 
 _Note: You can see a description of files and directories that are included in the repository [here](Files)._
 
+### Setup Rodan server for the client
+
+You will most likely have to have the Rodan server administrator whitelist the IP and port you wish to host the client on to enable [CORS](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing). Furthermore, you will need the following information from the Rodan server:
+
+ * server IP, port, and HTTP protocol (http or https)
+ * authentication method (token or session).
+
+This information will be used later in the installation.
+
+You will also need the Rodan server administrator to create an accounts for those users you wish to have access.
+
 ### 1. Install Node.js
 Rodan Client uses [Node.js](https://nodejs.org/en/) for many of its dependencies. Installation instructions for various platforms can be found [here](https://nodejs.org/en/download/package-manager/).
 
@@ -103,3 +114,11 @@ The `develop` task is the default task in `gulpfile.js`. This type of deployment
 ```
 user@computer:~/rodan-client$ ./node_modules/.bin/gulp dist
 ```
+The `dist` task will create a single JavaScript bundle file for the application and copy only those files required for deployment. This type of deployment is meant for production. All files required are stored in `rodan-client/dist`. You will have to setup a web server to statically serve the contents of this directory.
+
+If you wish to test the bundle, you can run:
+```
+user@computer:~/rodan-client$ ./node_modules/.bin/gulp dist:server
+```
+
+This does the same as the simple `dist` task, but also runs a small development server just as the `develop` task does on port 9001.

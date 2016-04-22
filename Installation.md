@@ -15,12 +15,16 @@ user@computer:~$ git clone https://github.com/DDMAL/rodan-client.git
 ```
 
 ### Install development dependencies
-Part of 
+Part of the deployment of Rodan Client is the installation of build dependencies. These are declared in the `devDependencies` section of `package.json`. When `npm install` is run from the root repository directory (i.e. `rodan-client`), `npm` downloads and installs each of the development dependencies in `rodan-client/node_modules`.
 ```
 user@computer:~$ cd rodan-client
 user@computer:~/rodan-client$ npm install
 ```
 
+_Note: A list of all development dependencies and their purpose can be found [here](Dependencies)._
+
 ### 4. Install application dependencies.
+
+
 ### 5. Configure.
 ### 6. Deploy.

@@ -1,1 +1,1 @@
-temp
+The following is a list of all dependencies of the Rodan Client. Note that the dependencies are listed in an order that attempts to reflect the importance of the dependency.

@@ -5,6 +5,17 @@ The following lists all Rodan Client configuration settings. Configuration setti
 * **`SERVER_AUTHENTICATION_TYPE` (required, no default)**: The authentication type. Either 'session' or 'token'.
 * **`SERVER_REQUEST_TIME_INTERVAL` (default: 60000)**: Interval (in milliseconds) after which the client will get the server time. Generally, the client extracts the server time from all responses from the server. However, if the client has not received a response from the server after this amount of time, the client will fire an HTTP HEAD request and get the server time. This means that the server MUST exposde the 'Date' response header. As such, it is recommended that this value be greater than the `EVENT_TIMER_FREQUENCY` to reduce traffic.
 
+### Client Admin
+When setting the following, it is recommended to use JSON object notation. For example:
+```
+ADMIN_CLIENT: {
+    NAME: 'John Doe',
+    EMAIL: 'john@doe.com'
+}
+```
+* **`ADMIN_CLIENT.NAME` (default: '')**: Name of client admin.
+* **`ADMIN_CLIENT.EMAIL` (default: '')**: Email of client admin.
+
 ### General
 * **`DATETIME_FORMAT` (default: 'YYYY-MM-DD HH:mm:ss')**: Date/time format. See http://momentjs.com/docs/#/displaying/format/.
 * **`EVENT_TIMER_FREQUENCY` (default: 3000)**: Event timer frequency (in milliseconds).

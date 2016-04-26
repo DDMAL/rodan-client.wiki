@@ -6,6 +6,8 @@
 #### [[User Manual]]
 
 #### [[Developer Manual]]
+ * [[API]]
+ * [[Radio events]]
  * [[Dependencies]]
  * [[Files]]
  * [[Plugins]]

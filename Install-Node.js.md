@@ -1,0 +1,1 @@
+Rodan Client uses [Node.js](https://nodejs.org/) for many of its dependencies. Installation instructions for various platforms can be found [here](https://nodejs.org/en/download/package-manager/).

@@ -8,5 +8,6 @@
   * [[Clone the repository]]
   * [[Install development dependencies]]
   * [[Install application dependencies]]
+  * [[Setup]]
   * [[Configure]]
   * [[Deploy]]

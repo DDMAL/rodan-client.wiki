@@ -9,5 +9,5 @@
   * [[Install development dependencies]]
   * [[Install application dependencies]]
   * [[Setup]]
-  * [[Configure]]
+  * [[Configuration]]
   * [[Deploy]]

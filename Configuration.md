@@ -25,7 +25,6 @@ ADMIN_CLIENT: {
 * **`EVENT_TIMER_FREQUENCY` (default: 3000)**: Event timer frequency (in milliseconds).
 * **`SERVER_WAIT_TIMER` (default: 500)**: If the client has been continuously waiting for responses from the server for this amount of time (in milliseconds), the client will begin to fire `EVENT__SERVER_WAITING` events, which will generally trigger a modal window to lock out the interface. This is used when heavy lifting is going on at the server side, such as a Workflow import.
 * **`SERVER_PANIC_TIMER` (default: 8000)**: Same as `SERVER_WAIT_TIMER`, only fires `EVENT__SERVER_PANIC`.
-* **`RESOURCE_DISTRIBUTOR_CATEGORY` (default: “Resource Distributor”)**: If you have a Job in your Job package meant solely for distributing Resources (i.e. takes in a single Resource and outputs that Resource) you have the option to use a feature that will automatically create a WorkflowJob of the correct Job that satisfies selected InputPorts. (This feature is described in the [[User Manual]]. If this is the case, those Jobs must have their category set to the value of `RESOURCE_DISTRIBUTOR_CATEGORY`.
 
 ### Interactive RunJob
 When a user acquires an interactive RunJob the server locks out all other users from acquiring that RunJob for X milliseconds (as defined by the server). The user’s client will attempt to continuously reacquire this lock every `RUNJOB_ACQUIRE_INTERVAL` milliseconds, but it will only do this for `RUNJOB_ACQUIRE_DURATION`.

@@ -31,4 +31,4 @@ ADMIN_CLIENT: {
 When a user acquires an interactive RunJob the server locks out all other users from acquiring that RunJob for X milliseconds (as defined by the server). The user’s client will attempt to continuously reacquire this lock every `RUNJOB_ACQUIRE_INTERVAL` milliseconds, but it will only do this for `RUNJOB_ACQUIRE_DURATION`.
 
 * **`RUNJOB_ACQUIRE_DURATION` (default: 3600000)**: Time (in milliseconds) that the client will attempt to hold a job.
-* **`RUNJOB_ACQUIRE_INTERVAL (default: 5000)**: Interval (in milliseconds) that the RunJob controller will use to reacquire interactive locks.
+* **`RUNJOB_ACQUIRE_INTERVAL` (default: 5000)**: Interval (in milliseconds) that the RunJob controller will use to reacquire interactive locks.

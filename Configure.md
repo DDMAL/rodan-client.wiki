@@ -14,7 +14,7 @@ user@computer:~/rodan-client$ cp js/Plugins.js.example Plugins.js
 ````
 Next, we need to make small edits to each.
 
-## `configuration.json`
+##### `configuration.json`
 At a minimum, we need to tell Rodan Client where the Rodan server is and how to connect to it.
 
 * `SERVER_HOST`: This is the host name of the Rodan server you want the client to interact with. For example, if the server was at IP 123.456.789.1, you would set `"SERVER_HOST": "123.456.789.1"`.

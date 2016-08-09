@@ -1,4 +1,4 @@
-Rodan Client requires very little configuration to get started. Only two files need to be managed:
+Rodan Client requires very little setup to get started. Only two files need to be managed:
 
 * `rodan-client/configuration.json`
 * `rodan-client/js/Plugins.js`

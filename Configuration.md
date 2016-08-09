@@ -20,7 +20,6 @@ ADMIN_CLIENT: {
 ````
 
 ### General
-* **`WEBSITE_URL` (default: ‘http://ddmal.github.io/rodan-client/’)**: Website URL.
 * **`DATETIME_FORMAT` (default: ‘YYYY-MM-DD HH:mm:ss’)**: Date/time format. See http://momentjs.com/docs/#/displaying/format/.
 * **`EVENT_TIMER_FREQUENCY` (default: 3000)**: Event timer frequency (in milliseconds).
 * **`SERVER_WAIT_TIMER` (default: 500)**: If the client has been continuously waiting for responses from the server for this amount of time (in milliseconds), the client will begin to fire `EVENT__SERVER_WAITING` events, which will generally trigger a modal window to lock out the interface. This is used when heavy lifting is going on at the server side, such as a Workflow import.
